@@ -1,0 +1,20 @@
+{
+  "name": "devtinderbackend",
+  "version": "1.0.0",
+  "description": "DevTinder making by aryan shukla",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "reactjs"
+  ],
+  "author": "aryan shukla",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
